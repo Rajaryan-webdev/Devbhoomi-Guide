@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>देवभूमि Guide — Smart Tourism · Uttarakhand</title>
+  <!-- Emoji SVG Favicon -->
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏔️</text></svg>" />
+  <meta name="description"
+    content="Discover hidden gems, avoid crowds, and explore Uttarakhand smartly with real-time crowd data and AI-powered guidance." />
+  <meta name="theme-color" content="#FACC15" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="देवभूमि" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="देवभूमि Guide — Smart Tourism App" />
+  <meta property="og:description" content="Hidden gems, live crowd data, AI guide for Uttarakhand travel." />
+  <meta property="og:type" content="website" />
+
+  <!-- PWA Manifest -->
+  <link rel="manifest" href="/manifest.json" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+
+
+  <style>
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --bg-primary: #FFFFFF;
+      --bg-secondary: #FFFBF0;
+      --bg-card: #FEFCE8;
+      --accent-yellow: #FACC15;
+      --accent-deep: #EAB308;
+      --accent-amber: #F59E0B;
+      --text-primary: #1C1917;
+      --text-secondary: #78716C;
+      --text-muted: #A8A29E;
+      --success: #16A34A;
+      --danger: #DC2626;
+      --warning: #D97706;
+      --border: #FEF08A;
+      --shadow: rgba(234, 179, 8, 0.15);
+      --font-display: 'Cormorant Garamond', serif;
+      --font-body: 'Outfit', sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    html,
+    body,
+    #root {
+      height: 100%;
+      width: 100%;
+      background: var(--bg-primary);
+      font-family: var(--font-body);
+      color: var(--text-primary);
+      overflow: hidden;
+    }
+
+    body {
+      -webkit-font-smoothing: antialiased;
+    }
+
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: var(--bg-secondary);
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: var(--accent-yellow);
+      border-radius: 99px;
+    }
+
+    /* Leaflet popup override */
+    .leaflet-popup-content-wrapper {
+      border-radius: 12px !important;
+      border: 1px solid #FEF08A !important;
+      box-shadow: 0 8px 30px rgba(234, 179, 8, 0.2) !important;
+      padding: 0 !important;
+    }
+
+    .leaflet-popup-content {
+      margin: 0 !important;
+    }
+
+    .leaflet-popup-tip {
+      background: white !important;
+    }
+
+    .leaflet-container {
+      font-family: 'Outfit', sans-serif !important;
+    }
+
+    .leaflet-control-zoom a {
+      color: #1C1917 !important;
+      background: white !important;
+      border: 1px solid #FEF08A !important;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(16px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes pulse {
+
+      0%,
+      100% {
+        opacity: 1;
+      }
+
+      50% {
+        opacity: 0.4;
+      }
+    }
+
+    @keyframes spin {
+      to {
+        transform: rotate(360deg);
+      }
+    }
+
+    @keyframes dotPulse {
+
+      0%,
+      80%,
+      100% {
+        transform: scale(0.6);
+        opacity: 0.4;
+      }
+
+      40% {
+        transform: scale(1);
+        opacity: 1;
+      }
+    }
+
+    @keyframes shimmer {
+      0% {
+        background-position: -200% 0;
+      }
+
+      100% {
+        background-position: 200% 0;
+      }
+    }
+
+    .fade-up {
+      animation: fadeUp 0.4s ease both;
+    }
+
+    .skeleton {
+      background: linear-gradient(90deg, #f5f5f4 25%, #ece9e1 50%, #f5f5f4 75%);
+      background-size: 200% 100%;
+      animation: shimmer 1.4s infinite linear;
+      border-radius: 8px;
+    }
+  </style>
+  <style>
+    /* Hide standard Google Translate UI and prevent it from shifting the body down */
+    .goog-te-banner-frame.skiptranslate {
+      display: none !important;
+    }
+
+    body {
+      top: 0px !important;
+    }
+
+    #google_translate_element {
+      display: none;
+    }
+  </style>
+  <script type="module" crossorigin src="/assets/index-zB8sjQto.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-CLUDwvkL.css">
+</head>
+
+<body>
+  <div id="google_translate_element"></div>
+  <div id="root"></div>
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({ pageLanguage: 'en' }, 'google_translate_element');
+    }
+  </script>
+  <script type="text/javascript"
+    src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</body>
+
+</html>

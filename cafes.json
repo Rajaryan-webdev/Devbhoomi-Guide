@@ -1,0 +1,217 @@
+{
+    "cafes": [
+        {
+            "id": 1,
+            "name": "Café Deodar",
+            "emoji": "☕",
+            "type": "Café",
+            "location": "Mussoorie",
+            "distance": "0.3 km",
+            "specialty": "Himalayan Brew + Maggi",
+            "crowd": 22,
+            "priceRange": "₹150-400",
+            "lat": 30.457417242263215,
+            "lng": 78.06535370070463
+        },
+        {
+            "id": 2,
+            "name": "Little Italy Lansdowne",
+            "emoji": "🍕",
+            "type": "Restaurant",
+            "location": "Lansdowne",
+            "distance": "1.2 km",
+            "specialty": "Wood-fired Pizza + Local Thali",
+            "crowd": 18,
+            "priceRange": "₹200-600",
+            "lat": 29.830177390635782,
+            "lng": 78.69388173368152
+        },
+        {
+            "id": 3,
+            "name": "Kausani Tea Lounge",
+            "emoji": "🍃",
+            "type": "Tea House",
+            "location": "Kausani",
+            "distance": "0.5 km",
+            "specialty": "Kumaoni Black Tea + Pakora",
+            "crowd": 15,
+            "priceRange": "₹80-250",
+            "lat": 29.85312068942915,
+            "lng": 79.60314559002335
+        },
+        {
+            "id": 4,
+            "name": "The Raven Café",
+            "emoji": "🦅",
+            "type": "Café",
+            "location": "Binsar",
+            "distance": "2.1 km",
+            "specialty": "Forest View Breakfast + Filter Coffee",
+            "crowd": 10,
+            "priceRange": "₹200-500",
+            "lat": 29.708728435810468,
+            "lng": 79.76446445561483
+        },
+        {
+            "id": 5,
+            "name": "Sattal Organic Kitchen",
+            "emoji": "🌿",
+            "type": "Restaurant",
+            "location": "Sattal",
+            "distance": "0.8 km",
+            "specialty": "Organic Kumaoni Thali + Fresh Juices",
+            "crowd": 25,
+            "priceRange": "₹150-350",
+            "lat": 29.34557587446492,
+            "lng": 79.53163848927419
+        },
+        {
+            "id": 6,
+            "name": "Chopta Camp Kitchen",
+            "emoji": "🏕️",
+            "type": "Camp Kitchen",
+            "location": "Chopta",
+            "distance": "0.2 km",
+            "specialty": "Campfire Meals + Hot Chai",
+            "crowd": 12,
+            "priceRange": "₹100-300",
+            "lat": 30.445170815193535,
+            "lng": 79.15697867137023
+        }
+    ],
+    "hotels": [
+        {
+            "id": 1,
+            "name": "Binsar Eco Lodge",
+            "emoji": "🌲",
+            "stars": 4,
+            "location": "Binsar",
+            "pricePerNight": 3200,
+            "status": "Peaceful",
+            "type": "Eco Lodge",
+            "highlight": "360° Himalayan views, no crowds",
+            "crowd": 15,
+            "lat": 29.705299681301575,
+            "lng": 79.7500696551083
+        },
+        {
+            "id": 2,
+            "name": "Kausani Himalayan Retreat",
+            "emoji": "🏔️",
+            "stars": 3,
+            "location": "Kausani",
+            "pricePerNight": 2100,
+            "status": "Quiet",
+            "type": "Homestay",
+            "highlight": "Run by local family, organic meals included",
+            "crowd": 20,
+            "lat": 29.83655781895963,
+            "lng": 79.60168627543145
+        },
+        {
+            "id": 3,
+            "name": "Lansdowne Heritage Bungalow",
+            "emoji": "🏡",
+            "stars": 3,
+            "location": "Lansdowne",
+            "pricePerNight": 2800,
+            "status": "Exclusive",
+            "type": "Heritage",
+            "highlight": "1920s British bungalow, forest walks",
+            "crowd": 12,
+            "lat": 29.835979255827898,
+            "lng": 78.69304314171654
+        },
+        {
+            "id": 4,
+            "name": "Sattal Jungle Camp",
+            "emoji": "💧",
+            "stars": 3,
+            "location": "Sattal",
+            "pricePerNight": 1800,
+            "status": "Peaceful",
+            "type": "Campsite",
+            "highlight": "Lakeside tents, birding tours included",
+            "crowd": 18,
+            "lat": 29.354454436799394,
+            "lng": 79.52511442702271
+        },
+        {
+            "id": 5,
+            "name": "Chopta Snow Camps",
+            "emoji": "❄️",
+            "stars": 3,
+            "location": "Chopta",
+            "pricePerNight": 2500,
+            "status": "Exclusive",
+            "type": "Camp",
+            "highlight": "Alpine meadows, stargazing nights",
+            "crowd": 10,
+            "lat": 30.45960326741523,
+            "lng": 79.15750421890208
+        },
+        {
+            "id": 6,
+            "name": "Abbot Mount Cottage",
+            "emoji": "⛪",
+            "stars": 4,
+            "location": "Abbot Mount",
+            "pricePerNight": 4500,
+            "status": "Exclusive",
+            "type": "Heritage Cottage",
+            "highlight": "Only 5 rooms, colonial-era charm",
+            "crowd": 5,
+            "lat": 29.383643297388872,
+            "lng": 80.16078634328184
+        }
+    ],
+    "localSpecialties": [
+        {
+            "name": "Kafal",
+            "emoji": "🍒",
+            "desc": "Wild berries found in Kumaon forests — sweet, tangy, and seasonal"
+        },
+        {
+            "name": "Bal Mithai",
+            "emoji": "🍫",
+            "desc": "Traditional Kumaoni sweet coated in white sugar balls"
+        },
+        {
+            "name": "Kumaoni Thali",
+            "emoji": "🍱",
+            "desc": "Complete meal with bhatt ki churkani, chainsoo, and rice"
+        },
+        {
+            "name": "Jhangora Kheer",
+            "emoji": "🥛",
+            "desc": "Barnyard millet pudding — light, nutritious, and unique to the hills"
+        },
+        {
+            "name": "Aloo Ke Gutke",
+            "emoji": "🥔",
+            "desc": "Spiced potatoes tempered with Himalayan herbs and mustard"
+        }
+    ],
+    "avoidPlaces": [
+        {
+            "name": "Nainital Mall Road",
+            "reason": "94% crowd · Jammed roads · 2hr wait times",
+            "emoji": "🚗"
+        },
+        {
+            "name": "Kempty Falls",
+            "reason": "89% crowd · Parking overflow · Extremely noisy",
+            "emoji": "💦"
+        },
+        {
+            "name": "Haridwar Har Ki Pauri",
+            "reason": "82% crowd on weekends · Best visited at dawn",
+            "emoji": "🙏"
+        },
+        {
+            "name": "Mussoorie Mall Road",
+            "reason": "78% crowd · Traffic jams from Library Chowk",
+            "emoji": "🚶"
+        }
+    ]
+}

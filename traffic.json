@@ -1,0 +1,82 @@
+[
+    {
+        "id": 1,
+        "route": "Haridwar → Rishikesh",
+        "status": "Moderate",
+        "delay": "15 min",
+        "congestion": 45,
+        "note": "Weekend traffic, clear by noon"
+    },
+    {
+        "id": 2,
+        "route": "Rishikesh → Tehri Dam",
+        "status": "Clear",
+        "delay": "0 min",
+        "congestion": 15,
+        "note": "Good road conditions"
+    },
+    {
+        "id": 3,
+        "route": "Dehradun → Mussoorie",
+        "status": "Heavy",
+        "delay": "45 min",
+        "congestion": 78,
+        "note": "Library Chowk bottleneck"
+    },
+    {
+        "id": 4,
+        "route": "Nainital → Bhimtal",
+        "status": "Jammed",
+        "delay": "1.5 hr",
+        "congestion": 92,
+        "note": "Weekend overflow, avoid till evening"
+    },
+    {
+        "id": 5,
+        "route": "Haldwani → Nainital",
+        "status": "Heavy",
+        "delay": "40 min",
+        "congestion": 75,
+        "note": "Kathgodam road heavily congested"
+    },
+    {
+        "id": 6,
+        "route": "Dehradun → Lansdowne",
+        "status": "Clear",
+        "delay": "0 min",
+        "congestion": 12,
+        "note": "Smooth run via Kotdwar"
+    },
+    {
+        "id": 7,
+        "route": "Rishikesh → Chopta",
+        "status": "Moderate",
+        "delay": "20 min",
+        "congestion": 35,
+        "note": "Some construction near Ukhimath"
+    },
+    {
+        "id": 8,
+        "route": "Almora → Binsar",
+        "status": "Clear",
+        "delay": "0 min",
+        "congestion": 8,
+        "note": "Excellent condition, barely any traffic"
+    },
+    {
+        "id": 9,
+        "route": "Kausani → Bageshwar",
+        "status": "Clear",
+        "delay": "0 min",
+        "congestion": 10,
+        "note": "Scenic mountain road, relaxed drive"
+    },
+    {
+        "id": 10,
+        "route": "Chakrata → Vikas Nagar",
+        "status": "Clear",
+        "delay": "0 min",
+        "congestion": 5,
+        "note": "Almost no traffic — perfectly peaceful"
+    }
+]

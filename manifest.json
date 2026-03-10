@@ -1,0 +1,22 @@
+{
+    "name": "देवभूमि Guide",
+    "short_name": "देवभूमि",
+    "description": "Smart Tourism App for Uttarakhand — discover hidden gems, avoid crowds, explore with AI.",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#FFFFFF",
+    "theme_color": "#FACC15",
+    "orientation": "portrait",
+    "icons": [
+        {
+            "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🗺️</text></svg>",
+            "sizes": "any",
+            "type": "image/svg+xml"
+        }
+    ],
+    "categories": [
+        "travel",
+        "navigation"
+    ],
+    "lang": "en-IN"
+}
